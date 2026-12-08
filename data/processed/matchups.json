@@ -21095,14 +21095,14 @@
     "matchup_period_id": 13,
     "scoring_period_id": null,
     "playoff_tier_type": "NONE",
-    "winner": "UNDECIDED",
-    "winner_team_id": null,
+    "winner": "HOME",
+    "winner_team_id": 6,
     "home_team_id": 6,
     "away_team_id": 1,
     "home_person_id": "person_007",
     "away_person_id": "person_002",
-    "home_score": 0.0,
-    "away_score": 0.0
+    "home_score": 113.6,
+    "away_score": 105.42
   },
   {
     "season": 2026,
@@ -21110,14 +21110,14 @@
     "matchup_period_id": 13,
     "scoring_period_id": null,
     "playoff_tier_type": "NONE",
-    "winner": "UNDECIDED",
-    "winner_team_id": null,
+    "winner": "AWAY",
+    "winner_team_id": 15,
     "home_team_id": 17,
     "away_team_id": 15,
     "home_person_id": "person_026",
     "away_person_id": "person_001",
-    "home_score": 0.0,
-    "away_score": 0.0
+    "home_score": 87.16,
+    "away_score": 100.7
   },
   {
     "season": 2026,
@@ -21125,14 +21125,14 @@
     "matchup_period_id": 13,
     "scoring_period_id": null,
     "playoff_tier_type": "NONE",
-    "winner": "UNDECIDED",
-    "winner_team_id": null,
+    "winner": "HOME",
+    "winner_team_id": 8,
     "home_team_id": 8,
     "away_team_id": 3,
     "home_person_id": "person_009",
     "away_person_id": "person_004",
-    "home_score": 0.0,
-    "away_score": 0.0
+    "home_score": 138.66,
+    "away_score": 83.12
   },
   {
     "season": 2026,
@@ -21140,14 +21140,14 @@
     "matchup_period_id": 13,
     "scoring_period_id": null,
     "playoff_tier_type": "NONE",
-    "winner": "UNDECIDED",
-    "winner_team_id": null,
+    "winner": "AWAY",
+    "winner_team_id": 20,
     "home_team_id": 19,
     "away_team_id": 20,
     "home_person_id": "person_024",
     "away_person_id": "person_025",
-    "home_score": 0.0,
-    "away_score": 0.0
+    "home_score": 100.62,
+    "away_score": 100.78
   },
   {
     "season": 2026,
@@ -21155,14 +21155,14 @@
     "matchup_period_id": 13,
     "scoring_period_id": null,
     "playoff_tier_type": "NONE",
-    "winner": "UNDECIDED",
-    "winner_team_id": null,
+    "winner": "HOME",
+    "winner_team_id": 18,
     "home_team_id": 18,
     "away_team_id": 16,
     "home_person_id": "person_027",
     "away_person_id": "person_021",
-    "home_score": 0.0,
-    "away_score": 0.0
+    "home_score": 138.88,
+    "away_score": 138.82
   },
   {
     "season": 2026,
@@ -21170,14 +21170,14 @@
     "matchup_period_id": 13,
     "scoring_period_id": null,
     "playoff_tier_type": "NONE",
-    "winner": "UNDECIDED",
-    "winner_team_id": null,
+    "winner": "HOME",
+    "winner_team_id": 14,
     "home_team_id": 14,
     "away_team_id": 11,
     "home_person_id": "person_019",
     "away_person_id": "person_015",
-    "home_score": 0.0,
-    "away_score": 0.0
+    "home_score": 101.34,
+    "away_score": 99.3
   },
   {
     "season": 2026,
